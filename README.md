@@ -17,3 +17,7 @@
 - الصف الرابع: https://falkalil.github.io/arabic/grade4/ · [APK](download/arabic4.apk) · [دون إنترنت](download/arabic4-offline.html)
 - الصف الخامس: https://falkalil.github.io/arabic/grade5/ · [APK](download/arabic5.apk) · [دون إنترنت](download/arabic5-offline.html)
 - الصف السادس: https://falkalil.github.io/arabic/grade6/ · [APK](download/arabic6.apk) · [دون إنترنت](download/arabic6-offline.html)
+
+## الجزء الثاني
+
+كتب لغتي للجزء الثاني (الصفوف ١–٦) انتقلت إلى مستودع مستقل: https://github.com/Falkalil/arabic-s2 — الموقع: https://falkalil.github.io/arabic-s2/
